@@ -16,6 +16,7 @@ of a row), the mean and the maximum of kappa(Q) (2-norm), and
   and, for Constructions 1 and 3, of the representation error
            ||V diag(a_i) V^* - C_i||_F / max(1, ||C_i||_F).
 Values of maxres at rounding level certify the extensions.
+@ Thanh Hieu Le @MQNU - DEC 01, 2026
 """
 import numpy as np
 import scipy.linalg as sl
